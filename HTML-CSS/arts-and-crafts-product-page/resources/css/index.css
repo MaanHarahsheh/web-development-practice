@@ -1,0 +1,42 @@
+body
+{
+}
+
+h1 {
+    font-family: Helvetica;
+    font-size: 100px;
+    font-weight: bold;
+    color: khaki;
+    text-align: center;
+/*    padding: 100px 0;
+    margin: 0;*/
+    background-size: cover;
+    background-color: #394751;
+    
+}
+
+h2 {
+    font-family: Helvetica;
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    background-color: red;
+}
+#h2-1 {
+    background-color: mediumspringgreen;
+}
+
+#h2-2 {
+    background-color: lightcoral;
+}
+
+#h2-3 {
+    background-color: skyblue;
+}
+
+.strong {
+    font-family: Helvetica;
+    font-weight: bold;
+    color: blue;
+}
+

@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <script>
+        let c = 0;
+        var R
+        function F() {
+            R = document.getElementById("button");
+            R.addEventListener("click",Display,false);
+            //document.writeln(" R == " + R);
+        }
+        function Display() {
+            c++;
+            R.setAttribute("value","Roll Dice -"+c);
+            let a = Math.floor(1 + Math.random() * 6);
+            let b = Math.floor(1 + Math.random() * 6);
+            var D = document.getElementById("img1");
+            D.innerHTML = "<img src='die" + a + ".png' >";
+            var C = document.getElementById("img2");
+            C.innerHTML = "<img src='die" + b + ".png' >";
+            var F = document.getElementById("img3");
+            if(a==b)
+                F.innerHTML = "you win after " + c;
+            else
+                F.textContent = "";
+            //document.writeln("<img src='die" + a + ".png' >");
+            //document.writeln("<img src='die" + b + ".png' >");
+        }
+        
+        window.addEventListener("load",F,false);
+    </script>
+</head>
+<body>
+    <input type="button" value="Roll Dice" id="button" />
+    <br />
+    <span id="img1"></span>
+    <span id="img2"></span>
+   
+    
+    <div id="img3"></div>
+</body>
+</html>

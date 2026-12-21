@@ -1,0 +1,71 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+
+    <script>
+        var T;
+        var X;
+//Write Start function to generate 2 random numbers between 0-9  and print this line [How Much is "random1 " times " random1" ?"] on paragraph 1;
+function Start(){
+  T= Math.floor(Math.random() * 10);
+  X= Math.floor(Math.random() * 10);
+var R1=document.getElementById("p1");
+R1.innerHTML="How Much is "+T+" times "+X+" ?"
+
+var R3=document.getElementById("b1");
+
+R3.addEventListener("click",check,false);
+
+}
+
+
+
+
+
+
+
+
+//Write Check function to check if the  answer that inserted by the user  is equal to random1 * random2 and print the result on paragraph 2;
+function check(){
+var answer = document.getElementById("t1").value.trim();
+var value = Number(answer);
+var R4 = document.getElementById("p2");
+if(answer !== "" && Number.isFinite(value) && value === T * X){
+R4.innerHTML="Good job";
+Start();
+}else{
+R4.innerHTML="Try again";
+}
+}
+
+
+window.addEventListener
+window.addEventListener("load",Start,false);
+    </script>
+</head>
+
+<!--Write body here -->
+
+<body>
+
+    <!--declare pargraph one-->
+    <p id="p1"></p>
+
+
+    <!--declare textbox1-->
+    your answer<input type="text" id="t1"><br>
+
+    window
+    <!--declare button-->
+    <input type="button" value="Check" id="b1">
+
+
+
+    <!--declare pargraph two-->
+    <p id="p2"></p>
+
+</body>
+
+</html>

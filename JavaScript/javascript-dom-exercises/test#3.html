@@ -1,0 +1,32 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <script>
+        var N=document.createElement("p");//creating a element
+        N.setAttribute("id","p1");//seting a attribute
+        N.setAttribute("style","color:red");//seting a attribute
+        var B=document.createTextNode("Paragraph added with JavaScript.");//creating the contant
+        N.appendChild(B);//adding the contant to the element
+        //how to add it to the DOM/body
+        function f(){
+            var I = document.getElementById("e2");
+            I.appendChild(N);//will be child to the element of the id
+            I.parentNode.appendChild(N);//will be in the end of the body
+            I.parentNode.insertBefore(N, I);
+            I.parentNode.replaceChild(N,I);
+            // replaceChild already removed I.
+
+        }
+        window.addEventListener("load", f, false);
+        
+    </script>
+</head>
+<body>
+    <h1 id="e1">first</h1>
+    <h1 id="e2">sacetnd</h1>
+    <h1 id="e3">thererd</h1>
+</body>
+</html>

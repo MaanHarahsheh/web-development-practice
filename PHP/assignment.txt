@@ -1,0 +1,26 @@
+<?php
+// Run this CLI example against a disposable schema. See the repository guide.
+mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
+$host = getenv('LAB_DB_HOST');
+$user = getenv('LAB_DB_USER');
+$password = getenv('LAB_DB_PASSWORD');
+$database = getenv('LAB_DB_NAME');
+$port = filter_var(getenv('LAB_DB_PORT') ?: '3306', FILTER_VALIDATE_INT,
+    ['options' => ['min_range' => 1, 'max_range' => 65535]]);
+if (!$host || !$user || $password === false || $password === '' || !$database || !$port) {
+    fwrite(STDERR, "Set the local LAB_DB_* connection variables.\n");
+    exit(1);
+}
+
+try {
+    $cont = mysqli_connect($host, $user, $password, $database, $port);
+    mysqli_query($cont, "INSERT INTO employe (id, name) VALUES (100, 'Example Employee')");
+    echo "Inserted example row 100.\n";
+} catch (mysqli_sql_exception $error) {
+    if ($error->getCode() === 1062) {
+        echo "Row already exists; existing data was preserved.\n";
+    } else {
+        fwrite(STDERR, "Database operation failed. Check local setup.\n");
+        exit(1);
+    }
+}

@@ -1,0 +1,11 @@
+.vs/
+.env
+
+.env.*
+!.env.example
+
+# Private JavaScript cheat sheet
+/JavaScript/javascript-dom-exercises/test#1cheat sheet.html
+
+/HTML-CSS/arts-and-crafts-product-page/
+/docs/previews/arts-and-crafts.png

@@ -2,6 +2,10 @@
 
 This collection pairs a styled product page with three small browser exercises in DOM events, input validation and random numbers.
 
+## Technologies and learning objectives
+
+Use HTML and CSS to build a catalogue with relative asset paths. Use browser JavaScript to validate input, replace a DOM element, and update images in response to clicks. Follow the exercise index from the static layout through the interactive examples.
+
 ## Exercise index
 
 | Project | Description | Concepts demonstrated | Status |
@@ -9,7 +13,7 @@ This collection pairs a styled product page with three small browser exercises i
 | [Arts and crafts catalogue](HTML-CSS/arts-and-crafts-product-page/index.html) | Browse three supply categories with locally bundled supply photographs. | HTML structure and CSS selectors | Static browser page |
 | [Multiplication exercise](JavaScript/javascript-dom-exercises/test%232.html) | Submit an answer and inspect feedback. | Events and conditional logic | Correct, incorrect, blank and nonnumeric cases checked |
 | [DOM replacement](JavaScript/javascript-dom-exercises/test%233.html) | Replace a heading with a paragraph. | DOM creation and replacement | Browser interaction checked |
-| [Dice exercise](JavaScript/javascript-dom-exercises/dice-roller/test%20for%20random%20img%20.html) | Roll two dice and update images and a counter. | Random values and DOM state | Four rolls checked across all six face images |
+| [Dice exercise](JavaScript/javascript-dom-exercises/dice-roller/test%20for%20random%20img%20.html) | Roll two dice and update images and a counter. | Random values and DOM state | Six deterministic rolls covered all six faces |
 
 The Arts and Crafts exercise follows a Codecademy curriculum brief. This edition uses independently licensed photographs and original catalogue copy. [Photo credits](ASSETS.md)
 
@@ -25,7 +29,7 @@ Open any linked HTML or JavaScript exercise directly in a browser with its adjac
 
 ![Dice exercise showing two local face images after a roll](docs/previews/dice.png)
 
-In offline Chrome, the quiz rejected blank answers even for a zero product, the DOM example inserted a neutral paragraph, and the dice counter and all six face images were verified. A nonwinning roll cleared the previous win message.
+In an offline Edge session, the quiz rejected blank, incorrect and nonnumeric answers, the DOM example inserted a neutral paragraph, and the dice counter and all six face images were verified. A nonwinning roll cleared the previous win message.
 
 ## Author
 
